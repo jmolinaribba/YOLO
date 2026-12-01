@@ -1,0 +1,23 @@
+# Dataset config for YOLO training.
+# Expected folder structure:
+#
+# dataset/
+# ├── images/
+# │   ├── train/   (img1.jpg, img2.jpg, ...)
+# │   └── val/
+# └── labels/
+#     ├── train/   (img1.txt, img2.txt, ...)   <- same name as the image
+#     └── val/
+#
+# Each .txt label file has one line per object:
+#   <class_id> <x_center> <y_center> <width> <height>
+# with all values normalized between 0 and 1.
+
+path: ./dataset        # dataset root
+train: images/train
+val: images/val
+
+names:
+  0: cat
+  1: dog
+  2: bottle
